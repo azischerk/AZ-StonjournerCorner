@@ -1,0 +1,29 @@
+.myLeaguesView {
+    display: flex;
+    flex-direction: column;
+}
+
+.leagues {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.ownedLeagues {
+    display: flex;
+    flex-direction: column;
+}
+
+.playedLeagues {
+    display: flex;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.subtitle{
+    font-style: italic;
+}

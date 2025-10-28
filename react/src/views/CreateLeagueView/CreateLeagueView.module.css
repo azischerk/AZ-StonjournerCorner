@@ -1,0 +1,16 @@
+.createLeagueView {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+}
+
+.form-button {
+    display: flex;
+    margin: auto;
+}
+
+.textbox{
+    margin: 10px;
+}

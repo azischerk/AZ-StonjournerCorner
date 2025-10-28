@@ -1,0 +1,22 @@
+.leagueHeader{
+    display: flex;
+    flex-direction: column;
+}
+
+.navButtons{
+    display: flex;
+    flex-direction: row;
+}
+
+.logo{
+    display: flex;
+    max-width: 10vw;
+}
+
+button{
+    display: flex;
+    flex-direction: row;
+    width: 33%;
+    justify-content: center;
+    font-size: xx-large;
+}

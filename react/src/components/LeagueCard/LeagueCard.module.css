@@ -1,0 +1,22 @@
+.leagueCard {
+    display: flex;
+    flex-direction: row;
+    outline: 3px black solid;
+    border-radius: 3px;
+    width: auto;
+    justify-content: space-evenly;
+}
+
+.leagueName {
+    display: flex;
+    align-items: center;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.leagueLogo {
+    display: flex;
+    max-height: 100px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
